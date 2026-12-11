@@ -1,0 +1,492 @@
+
+/* =================================
+   SAFAR PAKISTAN - HOMEPAGE
+================================= */
+
+
+/* =================================
+   HERO SECTION WITH BUS IMAGE
+================================= */
+
+.hero {
+    min-height: 540px;
+    background: linear-gradient(135deg, #123B35, #243B53);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 70px 8%;
+    color: white;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: rgba(233, 162, 59, 0.18);
+    color: #FFD18A;
+    padding: 9px 18px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #E9A23B;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #EEEEEE;
+    margin-bottom: 30px;
+    max-width: 620px;
+}
+
+
+/* HERO BUS IMAGE */
+
+.hero-image {
+    flex: 1;
+    max-width: 550px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* =================================
+   WELCOME SECTION
+================================= */
+
+.welcome-section {
+    background: #F7F5EF;
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.welcome-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 55px;
+    background: linear-gradient(135deg, #123B35, #243B53);
+    border: 2px solid #E9A23B;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(18, 59, 53, 0.15);
+}
+
+/* Welcome label */
+
+.welcome-label {
+    display: inline-block;
+    background: #E9A23B;
+    color: #123B35;
+    padding: 11px 25px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+/* Hide decorative lines */
+
+.welcome-line {
+    display: none;
+}
+
+/* Main heading */
+
+.welcome-container h2 {
+    color: #FFFFFF;
+    font-size: 36px;
+    line-height: 1.4;
+    margin-bottom: 22px;
+}
+
+.welcome-container h2 span {
+    display: block;
+    color: #E9A23B;
+}
+
+/* Highlighted introduction */
+
+.welcome-intro {
+    max-width: 850px;
+    margin: 0 auto 30px;
+    padding: 18px 25px;
+    background: #E9A23B;
+    color: #123B35;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.8;
+}
+
+/* Divider */
+
+.welcome-divider {
+    width: 75px;
+    height: 4px;
+    background: #E9A23B;
+    border-radius: 5px;
+    margin: 25px auto;
+}
+
+/* Paragraph cards */
+
+.welcome-text {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.welcome-text p {
+    background: rgba(255, 255, 255, 0.10);
+    color: #FFFFFF;
+    border: 1px solid #E9A23B;
+    border-radius: 8px;
+    padding: 22px 18px;
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.welcome-text p:hover {
+    background: rgba(233, 162, 59, 0.20);
+    transform: translateY(-5px);
+}
+
+/* Bottom tagline */
+
+.welcome-bottom {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 28px;
+    background: #E9A23B;
+    color: #123B35;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .welcome-container {
+        padding: 40px 30px;
+    }
+
+    .welcome-text {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-container h2 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .welcome-section {
+        padding: 40px 5%;
+    }
+
+    .welcome-container {
+        padding: 30px 18px;
+    }
+
+    .welcome-container h2 {
+        font-size: 26px;
+    }
+
+    .welcome-intro {
+        font-size: 15px;
+        padding: 15px;
+    }
+
+    .welcome-text p {
+        font-size: 14px;
+        padding: 17px;
+    }
+
+    .welcome-label {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .welcome-bottom {
+        font-size: 10px;
+        padding: 12px 18px;
+    }
+}
+
+/* =================================
+   DESTINATIONS SECTION
+================================= */
+
+.destinations-section {
+    padding: 85px 5%;
+}
+
+.destination-grid {
+    max-width: 1200px;
+    margin: 35px auto 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.destination-card {
+    min-height: 260px;
+    border-radius: 12px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    background-color: #243B53;
+    transition: 0.3s;
+}
+
+.destination-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.destination-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.05)
+    );
+    z-index: 1;
+}
+
+.destination-card h3,
+.destination-card p {
+    position: relative;
+    z-index: 2;
+}
+
+.destination-card:hover {
+    transform: translateY(-7px);
+}
+
+.destination-card h3 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.destination-card p {
+    color: #EEEEEE;
+    font-size: 14px;
+}
+
+
+/* =================================
+   WHY CHOOSE US
+================================= */
+
+.why-section {
+    background: #FFFFFF;
+    padding: 75px 5%;
+}
+
+.features-grid {
+    max-width: 1150px;
+    margin: 40px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    padding: 30px 25px;
+    text-align: center;
+    border: 1px solid #EEEEEE;
+    border-radius: 10px;
+    background: #FFFFFF;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    color: #123B35;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: #666666;
+}
+
+
+/* =================================
+   CALL TO ACTION
+================================= */
+
+.cta-section {
+    margin: 70px 5%;
+    padding: 55px 25px;
+    background: #123B35;
+    border-radius: 12px;
+    text-align: center;
+    color: white;
+}
+
+.cta-section h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.cta-section p {
+    margin-bottom: 25px;
+    color: #EEEEEE;
+}
+
+
+/* =================================
+   RESPONSIVE HOMEPAGE
+================================= */
+
+@media (max-width: 900px) {
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero {
+        gap: 20px;
+    }
+
+    .hero-image img {
+        height: 300px;
+    }
+
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome-container {
+        padding: 45px 35px;
+    }
+
+    .welcome-container h2 {
+        font-size: 33px;
+    }
+
+}
+
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: auto;
+        padding: 55px 6%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-image img {
+        height: 230px;
+    }
+
+    .destination-grid,
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-section {
+        padding: 45px 5%;
+    }
+
+    .welcome-container {
+        padding: 35px 22px;
+    }
+
+    .welcome-container h2 {
+        font-size: 27px;
+    }
+
+    .welcome-intro {
+        font-size: 15px;
+        padding: 15px;
+    }
+
+    .welcome-text p {
+        font-size: 14px;
+        line-height: 1.8;
+        padding: 15px;
+    }
+
+    .welcome-label {
+        font-size: 10px;
+        letter-spacing: 1.2px;
+        gap: 8px;
+    }
+
+    .welcome-line {
+        width: 20px;
+    }
+
+    .welcome-bottom {
+        font-size: 10px;
+        padding: 11px 16px;
+    }
+
+    .cta-section h2 {
+        font-size: 25px;
+    }
+
+}

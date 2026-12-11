@@ -1,0 +1,226 @@
+
+/* =================================
+   SAFAR PAKISTAN - DESTINATIONS
+================================= */
+
+/* DESTINATIONS HERO */
+
+.destinations-hero {
+    min-height: 350px;
+    background:
+        linear-gradient(rgba(18, 59, 53, 0.85), rgba(18, 59, 53, 0.75)),
+        linear-gradient(135deg, #123B35, #243B53);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+}
+
+.destinations-hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.destinations-hero p {
+    max-width: 650px;
+    font-size: 17px;
+    color: #EEEEEE;
+    line-height: 1.7;
+}
+
+/* ALL DESTINATIONS SECTION */
+
+.all-destinations {
+    padding: 80px 5%;
+    background: #F7F5EF;
+}
+
+.all-destinations-grid {
+    max-width: 1200px;
+    margin: 40px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+/* DESTINATION BOX */
+
+.destination-box {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.destination-box:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.13);
+}
+
+.destination-box img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.destination-info {
+    padding: 22px;
+}
+
+.destination-info h3 {
+    color: #123B35;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.destination-info p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* DESTINATIONS CTA */
+
+.destinations-cta {
+    margin: 70px 5%;
+    padding: 55px 25px;
+    background: #123B35;
+    border-radius: 12px;
+    text-align: center;
+    color: white;
+}
+
+.destinations-cta h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.destinations-cta p {
+    color: #EEEEEE;
+    margin-bottom: 25px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .all-destinations-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .destinations-hero h1 {
+        font-size: 35px;
+    }
+
+    .destinations-hero p {
+        font-size: 15px;
+    }
+
+    .all-destinations-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destinations-cta h2 {
+        font-size: 25px;
+    }
+
+}
+
+/* =================================
+   DESTINATION VIDEO SECTION
+================================= */
+
+.destination-videos {
+    padding: 75px 0;
+    background: #F7F5EF;
+}
+
+.video-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.video-heading h2 {
+    color: #123B35;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.video-heading p {
+    color: #666;
+    font-size: 16px;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.video-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.09);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.14);
+}
+
+.video-frame {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+
+.video-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.video-info {
+    padding: 20px;
+}
+
+.video-info h3 {
+    color: #123B35;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.video-info p {
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+    .video-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .video-heading h2 {
+        font-size: 27px;
+    }
+}
+

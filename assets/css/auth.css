@@ -1,0 +1,327 @@
+
+/* =========================================
+   SAFAR PAKISTAN - AUTHENTICATION PAGES
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #123B35,
+        #1A4548,
+        #243B53
+    );
+
+    background-attachment: fixed;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+header,
+.navbar {
+    flex-shrink: 0;
+}
+
+/* =========================================
+   FULL PAGE BACKGROUND
+========================================= */
+
+.auth-section {
+    flex: 1 0 auto;
+
+    width: 100%;
+    min-height: calc(100vh - 160px);
+
+    padding: 60px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: transparent;
+}
+
+/* =========================================
+   AUTHENTICATION CARD
+========================================= */
+
+.auth-container {
+    width: 100%;
+    max-width: 600px;
+
+    padding: 45px 50px;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.25);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* =========================================
+   HEADING
+========================================= */
+
+.auth-container h1 {
+    margin: 0 0 12px;
+
+    text-align: center;
+
+    font-size: 34px;
+    font-weight: 700;
+
+    color: #123B35;
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.auth-description {
+    margin: 0 0 30px;
+
+    text-align: center;
+
+    font-size: 15px;
+    line-height: 1.6;
+
+    color: #777777;
+}
+
+/* =========================================
+   FORM LAYOUT
+========================================= */
+
+.auth-container form {
+    display: flex !important;
+    flex-direction: column !important;
+
+    align-items: stretch !important;
+
+    width: 100% !important;
+}
+
+/* =========================================
+   LABELS
+========================================= */
+
+.auth-container label {
+    display: block !important;
+
+    width: 100% !important;
+
+    margin: 0 0 8px !important;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    color: #243B53;
+}
+
+/* =========================================
+   INPUT FIELDS
+========================================= */
+
+.auth-container input {
+    display: block !important;
+
+    width: 100% !important;
+    height: 52px !important;
+
+    padding: 12px 15px !important;
+
+    margin: 0 0 20px !important;
+
+    border: 1px solid #d8dedb !important;
+    border-radius: 9px !important;
+
+    background: #f8faf9 !important;
+
+    color: #222222;
+
+    font-size: 15px !important;
+
+    transition: all 0.3s ease;
+}
+
+/* Placeholder */
+
+.auth-container input::placeholder {
+    color: #999999;
+}
+
+/* Focus effect */
+
+.auth-container input:focus {
+    outline: none !important;
+
+    border-color: #E9A23B !important;
+
+    background: #ffffff !important;
+
+    box-shadow:
+        0 0 0 4px rgba(233, 162, 59, 0.15);
+}
+
+/* =========================================
+   CREATE ACCOUNT BUTTON
+========================================= */
+
+.auth-container .auth-btn {
+    display: block !important;
+
+    width: 100% !important;
+    height: 55px !important;
+
+    margin-top: 8px !important;
+
+    border: none !important;
+    border-radius: 9px !important;
+
+    background: #E9A23B !important;
+
+    color: #123B35 !important;
+
+    font-size: 17px !important;
+    font-weight: 700 !important;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* Button hover */
+
+.auth-container .auth-btn:hover {
+    background: #123B35 !important;
+
+    color: #ffffff !important;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(18, 59, 53, 0.2);
+}
+
+/* =========================================
+   LOGIN LINK
+========================================= */
+
+.auth-switch {
+    margin: 25px 0 0;
+
+    text-align: center;
+
+    font-size: 14px;
+
+    color: #777777;
+}
+
+.auth-switch a {
+    color: #123B35;
+
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    color: #E9A23B;
+}
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.error-message {
+    padding: 14px 16px;
+
+    margin: 0 0 22px;
+
+    background: #fff0f0;
+
+    color: #b00020;
+
+    border: 1px solid #ffd0d0;
+    border-radius: 9px;
+
+    text-align: center;
+
+    font-size: 14px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    flex-shrink: 0;
+}
+
+/* =========================================
+   TABLET AND MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .auth-section {
+        min-height: auto;
+
+        padding: 40px 15px;
+    }
+
+    .auth-container {
+        padding: 35px 25px;
+
+        border-radius: 15px;
+    }
+
+    .auth-container h1 {
+        font-size: 28px;
+    }
+
+    .auth-description {
+        font-size: 14px;
+    }
+
+    .auth-container input {
+        height: 50px !important;
+    }
+}
+
+/* Small mobile screens */
+
+@media (max-width: 400px) {
+
+    .auth-container {
+        padding: 30px 18px;
+    }
+
+    .auth-container h1 {
+        font-size: 25px;
+    }
+}

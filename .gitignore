@@ -1,0 +1,13 @@
+
+# Ignore private database credentials
+/config/database.php
+
+# Ignore environment secrets
+.env
+
+# Ignore temporary files
+*.log
+*.tmp
+
+# Ignore editor settings
+.vscode/

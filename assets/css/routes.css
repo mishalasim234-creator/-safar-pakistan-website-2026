@@ -1,0 +1,233 @@
+
+.routes-hero {
+    background: linear-gradient(rgba(18, 59, 53, 0.85), rgba(18, 59, 53, 0.85)),
+                url("../images/banners/banner1.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.routes-hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.routes-hero p {
+    font-size: 17px;
+}
+
+.routes-section {
+    padding: 70px 8%;
+    background: #F7F5EF;
+}
+
+.routes-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.route-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.route-card:hover {
+    transform: translateY(-5px);
+}
+
+.route-card h3 {
+    color: #123B35;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.route-card h3 span {
+    color: #E9A23B;
+    margin: 0 8px;
+}
+
+.route-details {
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    margin-bottom: 20px;
+}
+
+.route-details p {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.route-card .btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #E9A23B;
+    color: #123B35;
+    padding: 11px 22px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.route-card .btn:hover {
+    background: #123B35;
+    color: white;
+}
+
+@media (max-width: 700px) {
+    .routes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .routes-hero h1 {
+        font-size: 30px;
+    }
+}
+/* NO RESULTS SECTION */
+
+.no-results {
+    background: white;
+    padding: 35px 25px;
+    margin-top: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.no-results h3 {
+    color: #123B35;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.no-results p {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* BUTTON SPACING */
+
+.no-results-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.no-results-buttons .btn {
+    display: inline-block;
+    min-width: 200px;
+    text-align: center;
+    text-decoration: none;
+    background: #E9A23B;
+    color: #123B35;
+    padding: 13px 22px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.no-results-buttons .btn:hover {
+    background: #123B35;
+    color: white;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 500px) {
+
+    .no-results-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .no-results-buttons .btn {
+        width: 100%;
+    }
+
+}
+
+/* =====================================
+   AVAILABLE TRAVEL DATE SELECTOR
+===================================== */
+
+.date-selection-box {
+    background: #ffffff;
+    padding: 30px;
+    margin: 30px 0;
+    border-radius: 18px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.date-selection-box h3 {
+    color: #123B35;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.date-selection-box > p {
+    color: #667085;
+    margin-bottom: 22px;
+}
+
+.available-dates {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 12px;
+}
+
+.date-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 16px 10px;
+    background: #F7F5EF;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    color: #123B35;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.date-option span {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.date-option strong {
+    font-size: 13px;
+}
+
+.date-option:hover,
+.date-option.active {
+    background: #123B35;
+    border-color: #E9A23B;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.bus-results-heading {
+    margin: 35px 0 20px;
+    color: #123B35;
+}
+
+@media (max-width: 600px) {
+    .date-selection-box {
+        padding: 20px;
+    }
+
+    .available-dates {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

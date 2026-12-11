@@ -1,0 +1,169 @@
+
+/* =========================
+   CUSTOMER REVIEWS PAGE
+========================= */
+
+.contact-section {
+    padding: 60px 8%;
+    background: #F7F5EF;
+}
+
+.contact-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.contact-info,
+.contact-form {
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.contact-info h2,
+.contact-form h2 {
+    color: #123B35;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.contact-info label,
+.contact-info form label {
+    display: block;
+    color: #243B53;
+    font-weight: 600;
+    margin: 15px 0 8px;
+}
+
+.contact-info input,
+.contact-info select,
+.contact-info textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #DDD;
+    border-radius: 7px;
+    font-size: 15px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+.contact-info input:focus,
+.contact-info select:focus,
+.contact-info textarea:focus {
+    outline: none;
+    border-color: #123B35;
+}
+
+.contact-info .btn {
+    background: #123B35;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.contact-info .btn:hover {
+    background: #E9A23B;
+    color: #123B35;
+}
+
+.contact-item {
+    background: #F7F5EF;
+    padding: 18px;
+    border-left: 4px solid #E9A23B;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+.contact-item h3 {
+    color: #123B35;
+    margin-bottom: 10px;
+}
+
+.contact-item p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.contact-item p:nth-of-type(1) {
+    color: #E9A23B;
+    font-size: 20px;
+}
+
+.contact-item small {
+    color: #777;
+}
+
+.success-message {
+    background: #E5F5E9;
+    color: #176B35;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.error-message {
+    background: #FCE8E8;
+    color: #B42318;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-section {
+        padding: 35px 5%;
+    }
+}
+
+/* =========================
+   REVIEWS PAGE HERO
+========================= */
+
+.contact-hero {
+    background: #123B35;
+    color: #F7F5EF;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.contact-hero h1 {
+    color: #E9A23B;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.contact-hero p {
+    color: #F7F5EF;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .contact-hero h1 {
+        font-size: 30px;
+    }
+
+    .contact-hero {
+        padding: 50px 15px;
+    }
+}
